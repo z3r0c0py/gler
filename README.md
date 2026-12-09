@@ -1,6 +1,6 @@
 
 # GLER
-A glassy Option/Cmd-Space application launcher minimally written in AppKit.
+A glassy vertical oriented Option/Cmd-Space application launcher minimally written in AppKit.
 
 <PRE>
   
