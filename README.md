@@ -1,6 +1,9 @@
 
 # GLER
 A glassy vertical oriented Option/Cmd-Space application launcher minimally written in AppKit.
+- 325K executable
+- no swiftUI
+- super low RAM usage
 
 <PRE>
   
