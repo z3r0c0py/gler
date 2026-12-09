@@ -1,12 +1,19 @@
-<center>
-  <img height="880" alt="gler2" src="https://github.com/user-attachments/assets/6cdbf59e-69ff-44d5-b5c1-591c87e7c2f2" />
-</center>
-<pre>
-  
-</pre>
+
 # GLER
 A glassy Option/Cmd-Space application launcher minimally written in AppKit.
 
+<PRE>
+  
+</PRE>
+<CENTER>
 
-https://github.com/user-attachments/assets/1a0f550c-cba6-42db-8629-68349c87f7f6
+  
+
+
+
+https://github.com/user-attachments/assets/2c2baa3b-ffa9-4480-90bc-bf3c93a2d214
+</CENTER>
+
+
+
 
