@@ -10,11 +10,20 @@ A glassy vertical oriented Option/Cmd-Space application launcher minimally writt
 </PRE>
 <CENTER>
 
+
+https://github.com/user-attachments/assets/26cb0e43-aba7-48c4-81a2-5656ef23c552
+
+
+
+
+
+
+
+
+
   
 
 
-
-https://github.com/user-attachments/assets/2c2baa3b-ffa9-4480-90bc-bf3c93a2d214
 </CENTER>
 
 
